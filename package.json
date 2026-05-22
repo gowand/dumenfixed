@@ -1,0 +1,9 @@
+{
+  "name": "library-legends-render-working",
+  "version": "1.0.0",
+  "description": "Library Legends Türkiye - Render safe no dependency demo",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": "22.x"},
+  "dependencies": {}
+}
